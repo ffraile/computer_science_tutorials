@@ -151,7 +151,7 @@ We will read and write text files, represent records as CSV and JSON, distinguis
 - [Session 21 presentation slides](https://canva.link/7wckz66p8tuof9n): Opening activities, explanations and discussion prompts.
 
 ### Class materials
-
+- [Session 20 brief recap](../Modularization/follow_along/Session%2020%20-%20NumPy%20arrays%20and%20numerical%20operations%20-%20quick%20review.ipynb)
 - [Session 21 follow-along](../Modularization/follow_along/Session%2021%20-%20Structured%20data%20and%20serialisation%20-%20follow%20along.ipynb): Store equipment-inspection records in CSV and JSON and verify the recovered data.
 - [Session 21 practice](../Modularization/exercises/Session%2021%20-%20Structured%20data%20and%20serialisation%20-%20practice.ipynb): Apply the session concepts through tracing, code review and independent problems.
 

@@ -22,7 +22,7 @@ import csv
 from datetime import datetime
 
 # Set your serial port here (examples: 'COM7', '/dev/ttyACM0', '/dev/ttyUSB0')
-PORT = None  # e.g., 'COM7' or '/dev/ttyACM0'
+PORT = '/dev/cu.usbserial-10'  # e.g., 'COM7' or '/dev/ttyACM0'
 BAUD = 9600
 TIMEOUT = 1.5  # seconds
 

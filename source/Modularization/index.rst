@@ -33,6 +33,7 @@ advanced iterables notebooks; session 19 continues the work started in session 1
     Session 19 IoT challenge: Arduino–Python commands </Modularization/follow_along/Session 19 - IoT challenge - Arduino-Python commands - follow along>
     Session 20 Follow-along </Modularization/follow_along/Session 20 - NumPy arrays and numerical operations - follow along>
     Session 20 Practice </Modularization/exercises/Session 20 - NumPy arrays and numerical operations - practice>
+    Session 20 Quick review </Modularization/follow_along/Session 20 - NumPy arrays and numerical operations - quick review>
     Session 21 Follow-along </Modularization/follow_along/Session 21 - Structured data and serialisation - follow along>
     Session 21 Practice </Modularization/exercises/Session 21 - Structured data and serialisation - practice>
     Session 22 Follow-along </Modularization/follow_along/Session 22 - Pandas foundations - follow along>
