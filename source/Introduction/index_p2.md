@@ -212,6 +212,10 @@ We will identify keys and table grain, compare joins, check unmatched and duplic
 
 ---
 
+## Additional exercises (final exam preparation)
+- [Serial communication projects part I](../Data%20Manipulation/exercises/Serial%20Communication%20cards%20v2.ipynb): Apply the block concepts to Arduino-Python communication.
+- [Serial communication projects part II](../Data%20Manipulation/exercises/Serial%20Communication%20exam%20projects.ipynb): Apply the block concepts to Arduino-Python communication.
+
 ## Additional resources
 
 These materials extend the block and are not part of the Sessions 17–23 sequence.
